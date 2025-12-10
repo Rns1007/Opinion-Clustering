@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+scikit-learn
+umap-learn
+hdbscan
+sentence-transformers
+langchain==0.2.14
+langchain-google-genai
+langchain-experimental
+langgraph
+plotly
+sqlalchemy
+tabulate
+python-dotenv
